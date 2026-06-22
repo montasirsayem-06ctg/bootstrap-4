@@ -1,0 +1,49 @@
+@media (max-width: 768px) {
+    #first li a:hover::after{
+        display: none;
+    }
+     #button{
+        display: block;
+     }
+ 
+
+.w1{
+   
+font-size: 14px;
+
+}
+.w2{
+    font-size: 18px;
+}
+.w3{
+    font-size: 14px;
+}
+.w4 .a1{
+    font-size: 14px;
+}
+.w4 .a2{
+    font-size: 13px;
+}
+.content{
+   text-align: center;
+}
+.imgs{
+    max-width: 100%;
+    padding-top: 30px;
+}
+.var2{
+    position: relative;
+}
+.radius{
+    position: absolute;
+    
+    
+    
+        bottom: 89%;
+    left: 4%;
+    transform: rotate(180deg);
+}
+    .imgf2{
+    transform: rotatey(180deg);
+}
+ }

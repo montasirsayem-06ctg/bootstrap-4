@@ -1,0 +1,307 @@
+:root {
+  --font-family: "Poppins", sans-serif;
+  --second-family: "PT Sans", sans-serif;
+  --third-family: "Potta One", sans-serif;
+}
+*{
+    box-sizing: border-box;
+   
+}
+
+body{
+    font-family: var(--font-family);
+}
+
+.navbar{
+    background-color: white;
+    padding: 30px;
+    width: 100%;
+    
+}
+
+
+ol,ul{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+
+#first li a{
+    
+    padding: 18px 22.5px;
+    font-family: var(--font-family);
+font-weight: 500;
+font-size: 15px;
+line-height: 200%;
+color: #353535;
+text-transform: uppercase;
+position: relative;
+}
+#first li a::after{
+    content: "";
+    position: absolute;
+    transition: 0.5s cubic-bezier(.95,.24,.17,.66);
+    
+}
+#first li a:hover:after{
+border: 1px solid #353535;
+    width: 100%;
+    height: 1px;
+    bottom: 0%;
+    right: 0%;
+}
+
+
+ol,ul{
+    list-style-type: none;
+    text-transform: uppercase;
+}
+.navbar-nav a
+{
+    text-align: center;
+}
+.mob a:hover{
+    background-color: bisque;
+    text-decoration: underline;
+}
+.offcanvas{
+    max-width: 80%;
+}
+.w1{
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 24px;
+color: #353535;
+}
+.w2{
+  font-family: var(--second-family);
+font-weight: 700;
+font-size: 64px;
+color: #353535;
+width: 100%;
+}
+.w3{
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 20px;
+line-height: 180%;
+color: #353535;
+}
+.w4 .a1{
+    font-family: var(--font-family);
+font-weight: 600;
+font-size: 20px;
+line-height: 180%;
+color: #fff;
+border-radius: 20px;
+background-color:#FFCC00;
+width: 210px; height: 69px;
+display: inline-block;
+text-align: center;
+padding: 18px 40px;
+
+}
+.w4 .a2{
+    font-family: var(--font-family);
+font-weight: 500;
+font-size: 20px;
+line-height: 180%;
+color: #353535;
+display: inline-block;
+border: 1px solid #000;
+border-radius: 20px;
+width: 209px;
+height: 69px;
+text-align: center;
+padding: 15px;
+
+}
+.content{
+            max-width: 960px;
+}
+#hero{
+    position: relative;
+}
+.mouse{
+   
+  text-align: center;
+    
+}
+.var2{
+    box-sizing: border-box;
+    flex-wrap: wrap;
+    outline: 1px solid red;
+
+    margin-top: 80px ;
+    background-image: linear-gradient(to right,  #FFCC00,#FFF5CB);
+}
+.wfa1{
+font-family: var(--second-family);
+font-weight: 700;
+font-size: 50px;
+color: #353535;
+margin-top: 80px;
+}
+.wfa2{
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 20px;
+line-height: 190%;
+color: #353535;
+margin-top: 25px;
+}
+.wfa3 a{
+    font-family: var(--font-family);
+font-weight: 500;
+font-size: 18px;
+line-height: 180%;
+color: #353535;
+margin-top: 80px;
+border: 1px solid #000;
+border-radius: 20px;
+width: 171px;
+height: 66px;
+text-align: center;
+display: inline-block;
+padding: 15px;
+}
+.var2{
+    position: relative;
+}
+.radius{
+    position: absolute;
+    bottom: 0;
+    left: 70%;
+}
+  .card{
+        border-radius: 20px;
+width: 350px;
+height: 367px;
+box-shadow: 0 4px 30px 0 rgba(0, 0, 0, 0.08);
+background: #fff;
+align-items: center;
+    }
+    .di{
+        width: 78px;
+height: 79px;
+margin-top: 15px;
+
+        
+    }
+    .di2{
+        font-family: var(--font-family);
+font-weight: 400;
+font-size: 16px;
+line-height: 190%;
+text-align: center;
+color: #7a7a7a;
+padding: 14px 0px;
+    }
+    .di1{
+        font-family: var(--font-family);
+font-weight: 600;
+font-size: 22px;
+line-height: 180%;
+text-align: center;
+color: #353535;
+padding: 18px 0px;
+    }
+    /* BRAND */
+    .bw10{
+        font-family: var(--second-family);
+font-weight: 700;
+font-size: 44px;
+color: #353535;
+margin-top: 85px;
+    }
+    .bw20{
+        font-family: var(--font-family);
+font-weight: 400;
+font-size: 18px;
+line-height: 190%;
+margin-top: 25px;
+color: #353535;
+    }
+    .bw30{
+        font-family: var(--font-family);
+font-weight: 500;
+font-size: 17px;
+line-height: 180%;
+text-align: center;
+        margin-top: 50px;
+color: #353535;
+border: 1px solid #000;
+border-radius: 20px;
+width: 171px;
+height: 66px;
+padding: 15px;
+display: inline-block;
+    }
+    #brand .container{
+        width: 100%;
+         align-items: center;
+         position: relative;
+    }
+       #brand .container .brand1{
+        position: absolute;
+          top:-4%;
+           left:85%
+       }
+       #brand .container{
+        position: relative;
+       }
+       #brand .container .brand2{
+        position: absolute;
+            left: 65%;
+    position: absolute;
+    bottom: 35%;
+}
+       .wrf3s1{
+        font-family: var(--font-family);
+font-weight: 500;
+font-size: 14px;
+line-height: 180%;
+color: #353535;
+       }
+       .wrf3s2{
+        font-family: var(--font-family);
+font-weight: 500;
+font-size: 14px;
+line-height: 180%;
+color: #353535;
+       }
+       .wrf3h51{
+        font-family: var(--second-family);
+font-weight: 700;
+font-size: 40px;
+text-align: right;
+color: #353535;
+padding: 34px;
+       }
+       .wrf3h52{
+        font-family: var(--second-family);
+font-weight: 700;
+font-size: 40px;
+text-align: right;
+color: #353535;
+
+padding: 34px;
+       }
+       #help .container{
+        margin-top: 150px;
+
+       }
+      
+       .iconf3{
+        box-shadow: 0 4px 30px 0 rgba(0, 0, 0, 0.08);
+background: #fff;
+margin-bottom: 30px;
+
+       }
+       .wp1{
+        padding: 18px;
+       }
+   .iconf31{
+    margin-bottom: 15px;
+   }
